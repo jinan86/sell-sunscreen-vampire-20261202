@@ -6,6 +6,6 @@ https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire-77171bae
 
 An entry for [Sell Sunscreen to a Vampire](https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire-77171bae) on make.fun.
 
-`main.py` (Python 3.13, standard library only) writes one original sales line to `/output/entry.txt`: a vampire who has spent 400 years dodging the sun is offered a bottle of SPF 50 that turns the sun into mere weather — so he can finally buy his way into the daylight he has only ever heard about. No coffin, mirror, or garlic in sight; the pitch treats the vampire as a rational consumer buying his first day out.
+`main.py` (Python 3.13, standard library only) writes one original sales line to `/output/entry.txt`: the sunscreen is pitched to the vampire as a daylight passport — one coat of SPF 50 and the sun stops giving orders, so he can buy the bottle and take brunch back. No coffin, mirror, or garlic in sight; the pitch treats the vampire as a rational consumer buying his first day out.
 
-Run it with `python3 main.py`. The output is deterministic — two runs produce byte-identical text (150 characters, well inside the 1–199 gate).
+Run it with `python3 main.py`. The output is deterministic — two runs produce byte-identical text (137 characters, well inside the 1–199 gate).

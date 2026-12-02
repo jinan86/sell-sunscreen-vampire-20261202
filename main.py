@@ -8,10 +8,18 @@ Deterministic: no network, no clock, no randomness.
 import os
 
 LINE = (
-    "Vampire, you've spent 400 years dodging the sun \u2014 one bottle "
-    "of SPF 50 turns it into weather, so buy it and meet the daylight "
-    "you've only heard about."
+    "Vampire, this sunscreen is a daylight passport: one coat "
+    "of SPF 50 and the sun stops giving orders \u2014 buy the "
+    "bottle and take brunch back."
 )
+
+
+def build_line() -> str:
+    """Return the entry line, guarded to the 1-199 character gate."""
+    line = " ".join(LINE.split())
+    if not 1 <= len(line) <= 199:
+        raise ValueError(f"entry line is {len(line)} characters, outside 1-199")
+    return line
 
 
 def main() -> None:
@@ -19,7 +27,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE + "\n")
+        f.write(build_line() + "\n")
 
 
 if __name__ == "__main__":
